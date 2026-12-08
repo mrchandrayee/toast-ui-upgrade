@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>Toast UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="stage">
+  <header class="heading">
+    <h1>TOAST UI UPGRADE</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="preview basic-preview" aria-labelledby="basic-title">
+    <h2 id="basic-title" class="sr-only">Basic toast notification</h2>
+    <div class="toast basic-toast" role="status">
+      <button class="close" type="button" aria-label="Dismiss notification">×</button>
+      <strong>Congratulation</strong>
+      <span>Your action completed successfully</span>
+    </div>
+  </section>
+
+  <div class="upgrade-label" aria-hidden="true">👇 UPGRADE TO THIS 👇</div>
+
+  <section class="preview premium-preview" aria-labelledby="premium-title">
+    <h2 id="premium-title" class="sr-only">Upgraded toast notification</h2>
+    <div class="toast premium-toast" role="status">
+      <span class="success-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.6 3.6 7.6-8"/></svg>
+      </span>
+      <div class="toast-copy">
+        <strong>Congratulation</strong>
+        <span>Your action completed successfully</span>
+      </div>
+      <button class="close" type="button" aria-label="Dismiss notification">×</button>
+    </div>
+  </section>
+
+  <section class="demo-controls" aria-label="Toast notification demo controls">
+    <button type="button" class="demo-button" data-show="basic">Show basic toast</button>
+    <button type="button" class="demo-button premium-button" data-show="premium">Show premium toast</button>
+  </section>
+  <footer>FOLLOW FOR MORE<br>UI UPGRADES</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
